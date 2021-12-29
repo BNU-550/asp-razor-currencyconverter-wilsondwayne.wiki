@@ -1,12 +1,25 @@
 # ASP.Net Software Tools
 
 ## Question 1 (12 marks) – Explain Git
-1. What is it? Git is a DevOps tool used for source code management.
-2. What is commit, push and pull?  Push - pushing sends the recent commit history from your local repository up to GitHub. Pull - a pull grabs any changes from the GitHub repository and merges them into your local repository. Commit - committing is the process that records changes in the repository.
-3. What is clone? Cloning a GitHub repository creates a local copy of the remote repo. This allows you to make all of your edits locally rather than directly in the source files of the origin repo.
-4. What is branching? Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository. 
-5. What is a pull request? Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub.
-6. What is an Issue? Issues let you track your work on GitHub, where development happens. an issue allows you to focus on the important tasks and keep plans up to date at the same time
+1. What is it? 
+Git is a DevOps tool used for source code management.
+
+2. What is commit, push and pull? 
+*  Push - pushing sends the recent commit history from your local repository up to GitHub. 
+* Pull - a pull grabs any changes from the GitHub repository and merges them into your local repository. 
+* Commit - committing is the process that records changes in the repository.
+
+3. What is clone? 
+Cloning a GitHub repository creates a local copy of the remote repo. This allows you to make all of your edits locally rather than directly in the source files of the origin repo.
+
+4. What is branching? 
+Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository. 
+
+5. What is a pull request? 
+Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub.
+
+6. What is an Issue?
+ Issues let you track your work on GitHub, where development happens. an issue allows you to focus on the important tasks and keep plans up to date at the same time
 
 
 
@@ -16,8 +29,8 @@ Minification is the process of removing all of the unnecessary code within your 
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
+Bootstrap is a popular CSS framework. The bootstrap grid system is based on a twelve columns grid system.
 
-[INSERT ANSWER HERE]
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
