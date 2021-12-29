@@ -1,7 +1,7 @@
 # ASP.Net Software Tools
 
 ## Question 1 (12 marks) – Explain Git
-1. What is it? ( Git is a DevOps tool used for source code management.)
+1. What is it? (Git is a DevOps tool used for source code management.)
 2. What is commit, push and pull
 3. What is clone
 4. What is branching
