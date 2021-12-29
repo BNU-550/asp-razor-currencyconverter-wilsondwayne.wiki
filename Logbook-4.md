@@ -17,7 +17,7 @@ Git is a DevOps tool used for source code management.
 * Branches allow you to develop features, fix bugs, or safely experiment with new ideas in a contained area of your repository. 
 
 5. What is a pull request? 
-Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub.
+* Pull requests let you tell others about changes you've pushed to a branch in a repository on GitHub.
 
 6. What is an Issue?
 *  Issues let you track your work on GitHub, where development happens. an issue allows you to focus on the important tasks and keep plans up to date at the same time
