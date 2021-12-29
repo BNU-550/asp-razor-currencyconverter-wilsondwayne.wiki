@@ -1,8 +1,8 @@
 # ASP.Net Software Tools
 
 ## Question 1 (12 marks) – Explain Git
-1. What is it? (Git is a DevOps tool used for source code management.)
-2. What is commit, push and pull
+1. What is it? Git is a DevOps tool used for source code management.
+2. What is commit, push and pull? Push - pushing sends the recent commit history from your local repository up to GitHub. Pull - a pull grabs any changes from the GitHub repository and merges them into your local repository. Commit - committing is the process that records changes in the repository.
 3. What is clone
 4. What is branching
 5. What is a pull request
