@@ -21,8 +21,8 @@ Why it is useful for building web interface layouts. How many columns is the boo
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
-
-[INSERT ANSWER HERE]
+ 
+it would not be advantageous to build my own registration and login system from scratch because Microsoft already provides this. A system that already offers this functionality is Azure.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
