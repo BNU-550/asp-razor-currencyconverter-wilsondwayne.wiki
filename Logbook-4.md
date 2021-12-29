@@ -2,6 +2,7 @@
 
 ## Question 1 (12 marks) – Explain Git
 1. What is it? 
+
 Git is a DevOps tool used for source code management.
 
 2. What is commit, push and pull? 
