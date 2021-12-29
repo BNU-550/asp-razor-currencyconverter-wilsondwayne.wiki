@@ -10,7 +10,7 @@ Git is a DevOps tool used for source code management.
 * Pull - a pull grabs any changes from the GitHub repository and merges them into your local repository. 
 * Commit - committing is the process that records changes in the repository.
 
-3. What is clone? 
+3. What is clone?
 Cloning a GitHub repository creates a local copy of the remote repo. This allows you to make all of your edits locally rather than directly in the source files of the origin repo.
 
 4. What is branching? 
