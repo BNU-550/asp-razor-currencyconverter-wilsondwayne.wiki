@@ -32,7 +32,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+It means that int variable is nullable. So you can place a null value in the variable.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
