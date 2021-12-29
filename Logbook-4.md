@@ -26,17 +26,18 @@ Git is a DevOps tool used for source code management.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-Minification is the process of removing all of the unnecessary code within your source code. It is useful because it reduces the load time.
+* Minification is the process of removing all of the unnecessary code within your source code. It is useful because it reduces the load time.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
-Bootstrap is a popular CSS framework. The bootstrap grid system is based on a twelve columns grid system.
+
+* Bootstrap is a popular CSS framework. The bootstrap grid system is based on a twelve columns grid system.
 
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
  
-it would not be advantageous to build my own registration and login system from scratch because Microsoft already provides this. A system that already offers this functionality is Azure.
+* It would not be advantageous to build my own registration and login system from scratch because Microsoft already provides this. A system that already offers this functionality is Azure.
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -46,7 +47,7 @@ it would not be advantageous to build my own registration and login system from 
 }
 ```
 
-It means that int variable is nullable. So you can place a null value in the variable.
+* It means that the int variable is nullable. So you can place a null value in the variable.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
