@@ -11,7 +11,7 @@ is entered.
 
 [my currency converter](https://github.com/BNU-550/asp-razor-currencyconverter-wilsondwayne)     
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
+![screenshot of index page]()
 
 
 ## Task 2 (4 marks)
